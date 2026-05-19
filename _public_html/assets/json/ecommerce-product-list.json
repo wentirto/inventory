@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": 9,
+      "product_name": "Air Jordan",
+      "category": 3,
+      "stock": 0,
+      "sku": 31063,
+      "price": "$125",
+      "qty": 942,
+      "status": 3,
+      "image": "product-9.png",
+      "product_brand": "Air Jordan is a line of basketball shoes produced by Nike"
+    }
+  ]
+}
